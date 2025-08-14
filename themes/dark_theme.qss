@@ -1,0 +1,99 @@
+/* In file: themes/dark_theme.qss */
+* {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 10pt;
+}
+QMainWindow {
+    background-color: #212121;
+}
+QWidget#top_navbar {
+    background-color: #303030;
+}
+QWidget#sidebar {
+    background-color: #303030;
+    border-right: 1px solid #424242;
+}
+QLabel#app_title {
+    color: #FFFFFF;
+    font-size: 14pt;
+    font-weight: bold;
+    padding-left: 10px;
+}
+QLabel#toggle_sidebar_button, QLabel#home_button, QLabel#downloads_button, QLabel#theme_button {
+    padding: 8px;
+    border-radius: 4px;
+}
+QLabel:hover#toggle_sidebar_button, QLabel:hover#home_button, QLabel:hover#downloads_button, QLabel:hover#theme_button {
+    background-color: #424242;
+}
+
+/* --- Sidebar Navigation Buttons --- */
+HTMLIconButton {
+    color: #BDBDBD;
+    padding: 12px;
+    border-radius: 4px;
+}
+HTMLIconButton:hover {
+    background-color: #424242;
+    color: #FFFFFF;
+}
+HTMLIconButton[is_active="true"] {
+    background-color: #0D47A1;
+    color: #FFFFFF;
+}
+
+/* --- Content Area & Widgets --- */
+QWidget#content_area, QWidget#home_page, QDialog {
+    background-color: #212121;
+    color: #FFFFFF;
+}
+QLabel {
+    color: #FFFFFF;
+    background-color: transparent;
+}
+QLabel#title {
+    color: #FFFFFF;
+    font-size: 28pt;
+    font-weight: bold;
+}
+QLineEdit {
+    background-color: #424242;
+    border: 1px solid #616161;
+    border-radius: 4px;
+    padding: 8px;
+    color: #FFFFFF;
+}
+QLineEdit:focus {
+    border-color: #42A5F5;
+}
+QPushButton {
+    background-color: #1976D2;
+    color: #FFFFFF;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background-color: #1E88E5;
+}
+QTableWidget {
+    background-color: #303030;
+    color: #FFFFFF;
+    border: 1px solid #424242;
+    gridline-color: #424242;
+}
+QTableWidget::item:selected {
+    background-color: #1976D2;
+}
+QHeaderView::section {
+    background-color: #424242;
+    color: #FFFFFF;
+    padding: 8px;
+    border: none;
+    font-weight: bold;
+}
+QListWidget {
+    background-color: #303030;
+    border: 1px solid #424242;
+}
